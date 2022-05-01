@@ -1,1 +1,1 @@
-Welcome to the sample wiki!
+### [hi1](https://github.com/DHKH-null29/sample/wiki/hi1)
