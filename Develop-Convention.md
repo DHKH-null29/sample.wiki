@@ -38,11 +38,11 @@
 ```
 feat : 새로운 기능 추가
 fix : 버그 & 기능 수정, 개선, 변경
-docs : 문서 수정
-chore : 그 외 자잘한 작업
+docs : 문서 수정 (ex: .md, .txt)
+chore : 그 외 자잘한 작업 (ex: yml, properties)
 test : 테스트 코드
 build : 시스템 또는 외부 종속성에 영향을 미치는 변경사항(npm 같은거 말하는 듯)
-ci : CI/CD
+ci : CI/CD (ex: travisCI, github-actions 등)
 style : 코드 의미에 영향을 주지 않는 변경사항 (포맷, 세미콜론 누락, 공백 등)
 refactor : 로직, 동작 변경 없기 구조적인 변경만 발생했을 경우(효율성 증가, 재사용성 증가 목적의)
 ```
