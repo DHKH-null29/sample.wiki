@@ -32,11 +32,14 @@
 
 > 같이 정해야 합니다.
 
-- `feature/#이슈번호/간단한-작업내용`
+`<type>/<issue number>/<summary>`
 
-아니면 어차피 다 피쳐일텐데
+- 예시: `feat/#13/signup`
 
-- `backend/사람/#이슈번호/작업내용`
+
+`<fe/be>/<type>/<issue number>/<summary>`
+
+- 예시: `be/feat/#15/member-register`
 
 
 
@@ -68,7 +71,7 @@ refactor : 로직, 동작 변경 없기 구조적인 변경만 발생했을 경�
 
 - 부연설명, 커밋한 이유 작성
 
-- 어떻게 했는지는 쓰지 말고,  왜 했는지를 작성
+- 어떻게 보다는 `무엇`을 `왜` 했는지 작성
 
 
 <br>
@@ -85,7 +88,7 @@ refactor : 로직, 동작 변경 없기 구조적인 변경만 발생했을 경�
 
 **내용**
 
-- 이슈번호 명시
+- 이슈번호 명시 `resolves #이슈번호` 
 
 - 뭘 했나요?(작업 내용 기재)
 
@@ -100,20 +103,23 @@ refactor : 로직, 동작 변경 없기 구조적인 변경만 발생했을 경�
 - 느낀점
 
 
-
 <br>
 
-## Code Convention
+## Merge Rule
 
-> 같이 정해야 합니다.
+- [참고하기](https://dongminyoon.tistory.com/56)
 
-- EX) Google Java Style Guide
+예시
+
+- `feature` -> `develop` : `squash merge`
+
+- `develop` -> `master` : `rebase merge`
+
+
 
 <br>
 
 ## Review Rule
-
-> 같이 정해야 합니다.
 
 **PR 저자**
 
@@ -148,3 +154,27 @@ refactor : 로직, 동작 변경 없기 구조적인 변경만 발생했을 경�
 - 폭언, 욕설, 인격모독 금지
 
 - 스타일, 문법, 컨벤션 등 사소한 문제 이외에 **사유 or 사실 or 사상 없는 리팩터링, 변경 요청 금지**
+
+<br>
+
+## Code Convention
+
+> 같이 정해야 합니다.
+
+- EX) Google Java Style Guide
+
+- `pull request` 리뷰 전 `sonarlint` 같은 코드분석 플러그인 도입해서 컨벤션 검사 하는 것도 고려해볼만 함
+
+<br>
+
+**최소한의 Clean Code Rule**
+
+> 예시입니다.
+
+- 하나의 메소드에서 깊이 2 이하만을 허용 (함수 하나에 많은 역할을 부여하지 말란 의미임)
+
+- 축약형 변수명, 메소드명 금지
+
+
+<br>
+
